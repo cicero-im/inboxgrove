@@ -46,7 +46,7 @@ python-dotenv==1.0.0
 aiosmtplib==3.0.1
 
 # Development
-pytest==7.4.3
+pytest==9.0.3
 pytest-asyncio==0.21.1
 pytest-cov==4.1.0
 black==23.12.0
